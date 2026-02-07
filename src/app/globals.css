@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #E5E7EB;
+  /* Concrete Grey */
+  --color-secondary: #09090B;
+  /* Carbon Black */
+  --color-tertiary: #DC2626;
+  /* Racing Red */
+  --color-neutral: #9CA3AF;
+  /* Cold Steel */
+
+  --font-sans: var(--font-inter);
+}
+
+:root {
+  --background: #E5E7EB;
+  --foreground: #09090B;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
+  /* Prevent horizontal scroll from floating elements */
+}
+
+/* Antigravity Utilities */
+.glass-panel {
+  background: rgba(229, 231, 235, 0.1);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(156, 163, 175, 0.3);
+}
+
+.float-shadow {
+  box-shadow: 0 20px 40px -10px rgba(9, 9, 11, 0.5);
+}
+
+.hero-text-gradient {
+  background: linear-gradient(to right, #09090B, #9CA3AF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Hero Dot Pattern Overlay */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  /* Sits on top of video */
+  /* A tiny dot pattern that makes the eye perceive "sharpness" */
+  background-image: radial-gradient(#000 1px, transparent 0);
+  background-size: 4px 4px;
+  opacity: 0.1;
+  /* Barely visible, but effective */
+  pointer-events: none;
+}
